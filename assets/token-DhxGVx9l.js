@@ -1,0 +1,1 @@
+import{fn as e}from"./internal-Rw5LA5eb.js";var t=e(`table`);export{t};

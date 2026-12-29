@@ -1,1 +1,0 @@
-import{pn as e}from"./internal-BuSd8Puv.js";var t=e(`table`);export{t};

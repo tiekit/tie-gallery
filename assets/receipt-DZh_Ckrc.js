@@ -1,0 +1,1 @@
+import{z as e}from"./internal-Rw5LA5eb.js";function t(t){return r=>{r!==null&&e(t)?.takeDelivered()===!0&&queueMicrotask(()=>{let{ownerDocument:e}=r;(e.activeElement===null||e.activeElement===e.body)&&n(r)})}}function n(e){e.hasAttribute(`tabindex`)||(e.tabIndex=-1),e.focus()}export{n,t};
