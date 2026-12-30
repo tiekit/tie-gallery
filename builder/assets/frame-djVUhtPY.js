@@ -1,0 +1,1 @@
+import{t as e}from"./define-field-C-I_ilWK.js";import{t}from"./field-Ba3TOSSx.js";import{t as n}from"./jsx-runtime-Dq3jvCPo.js";var r=n(),i=e(e=>r.jsx(t,{...e.field})),a=e(e=>r.jsx(t,{...e.field,inline:!0}));export{i as default,a as inline};

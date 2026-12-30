@@ -1,0 +1,1 @@
+import{r as e}from"./utils-BbNuOAQ7.js";function t(t){return e(t)&&typeof t.$msg==`string`}export{t};

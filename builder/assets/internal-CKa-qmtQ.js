@@ -1,0 +1,1 @@
+import{l as e,x as t}from"./solid-Dv5EVzdm.js";var n=e(null),r=e(null),i=e(null);e(null);function a(){let e=t(r);if(e===null)throw TypeError(`This hook must be used inside <TieForm>.`);return e}function o(){let e=t(n);if(e===null)throw TypeError(`This hook must be used inside <TieForm>.`);return e}function s(){return t(n)??void 0}export{s as a,o as i,n,a as o,r,i as t};
